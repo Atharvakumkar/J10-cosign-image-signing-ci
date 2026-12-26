@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.log
+.venv/
+*.key
+cosign.key
+cosign-verify.json

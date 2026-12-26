@@ -1,0 +1,12 @@
+.git
+.gitignore
+Jenkinsfile
+README.md
+*.key
+cosign.key
+cosign.pub
+cosign-verify.json
+__pycache__
+*.pyc
+venv
+.venv
